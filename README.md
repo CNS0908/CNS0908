@@ -8,9 +8,6 @@ I study epigenetics and am interested in how differences between cancer cells sh
 
 ### Publications
 
-- **2026 · PNAS** — [High-throughput deformability-based microfluidic sorting reveals metastatic cancer subpopulations](https://doi.org/10.1073/pnas.2604094123)  
-  RNA-seq analysis and EMT scoring in R
-- **2025 · Science Advances** — [Advances in machine learning-enhanced microfluidic cell sorting](https://doi.org/10.1126/sciadv.aea6007)  
-  Co-first author, listed first · Review
-- **2025 · Analytical Chemistry** — [Multi-Vortex Regulation in a Simple Semicircular Microchannel with Ordered Micro-Obstacles for High-Throughput Buffer Exchange](https://doi.org/10.1021/acs.analchem.4c06310)  
-  Microfluidic chip fabrication and perfusion
+- **2026 · PNAS** — [High-throughput deformability-based microfluidic sorting reveals metastatic cancer subpopulations](https://doi.org/10.1073/pnas.2604094123)
+- **2025 · Science Advances** — [Advances in machine learning-enhanced microfluidic cell sorting](https://doi.org/10.1126/sciadv.aea6007)
+- **2025 · Analytical Chemistry** — [Multi-Vortex Regulation in a Simple Semicircular Microchannel with Ordered Micro-Obstacles for High-Throughput Buffer Exchange](https://doi.org/10.1021/acs.analchem.4c06310)
